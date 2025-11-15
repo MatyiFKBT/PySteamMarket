@@ -16,7 +16,8 @@ curAbbrev = {
     'CHF' : 4,
     'RUB' : 5,
     'KRW' : 16,
-    'CAD' : 20,
+    'UAH' : 18,
+    'CAD' : 20,   
 }
 
 def get_item(appid, name, currency='EUR'):
